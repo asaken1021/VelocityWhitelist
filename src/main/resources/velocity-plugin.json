@@ -1,0 +1,10 @@
+{
+  "id": "velocitywhitelist",
+  "name": "VelocityWhitelist",
+  "version": "${version}",
+  "description": "Whitelist plugin for Velocity.",
+  "url": "https://www.asaken1021.net",
+  "authors": ["asaken1021"],
+  "dependencies": [],
+  "main": "net.asaken1021.velocitywhitelist.VelocityWhitelist"
+}
